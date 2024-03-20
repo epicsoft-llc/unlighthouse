@@ -1,16 +1,9 @@
 version: "3.8"
 services:
 
-  unlighthouse-mobile:
+  unlighthouse:
     image: epicsoft/unlighthouse:latest
-    container_name: unlight-esnge-mobile
-    command: unlighthouse --site="https://example.com"
+    container_name: unlighthouse
+    command: "unlighthouse --site='https://example.com' --dekstop"
     ports:
       - 5678:5678
-
-  unlighthouse-desktop:
-    image: epicsoft/unlighthouse:latest
-    container_name: unlighthouse-desktop
-    command: unlighthouse --site="https://example.com" --dekstop
-    ports:
-      - 5679:5678

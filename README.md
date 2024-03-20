@@ -112,22 +112,15 @@ If you have any questions, please create a ticket or contact us directly.
 version: "3.8"
 services:
 
-  unlighthouse-mobile:
+  unlighthouse:
     image: epicsoft/unlighthouse:latest
-    container_name: unlight-esnge-mobile
-    command: unlighthouse --site="https://example.com"
+    container_name: unlighthouse
+    command: "unlighthouse --site='https://example.com' --dekstop"
     ports:
       - 5678:5678
-
-  unlighthouse-desktop:
-    image: epicsoft/unlighthouse:latest
-    container_name: unlighthouse-desktop
-    command: unlighthouse --site="https://example.com" --dekstop
-    ports:
-      - 5679:5678
 ```
 
-The docker containers can be accessed under http://localhost:5678 and http://localhost:5679.
+The Docker container can be accessed under http://localhost:5678.
 
 ## License
 
