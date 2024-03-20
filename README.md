@@ -106,6 +106,29 @@ Take a look at the Unlighthouse documentation: https://unlighthouse.dev/guide/gu
 The commands can be easily adapted to the Docker container.  
 If you have any questions, please create a ticket or contact us directly. 
 
+### Docker-Compose example
+
+```yml
+version: "3.8"
+services:
+
+  unlighthouse-mobile:
+    image: epicsoft/unlighthouse:latest
+    container_name: unlight-esnge-mobile
+    command: unlighthouse --site="https://example.com"
+    ports:
+      - 5678:5678
+
+  unlighthouse-desktop:
+    image: epicsoft/unlighthouse:latest
+    container_name: unlighthouse-desktop
+    command: unlighthouse --site="https://example.com" --dekstop
+    ports:
+      - 5679:5678
+```
+
+The docker containers can be accessed under http://localhost:5678 and http://localhost:5679.
+
 ## License
 
 MIT License see [LICENSE](https://gitlab.com/epicsoft-networks/unlighthouse/blob/main/LICENSE)
