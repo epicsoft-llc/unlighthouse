@@ -31,6 +31,9 @@ latest:
         -t ${DOCKER_REGISTRY}:${VERSION} 
         --build-arg BUILD_DATE=$(date -u +'%Y-%m-%dT%H:%M:%SZ')
     - docker run --rm ${CI_REGISTRY_IMAGE}:${VERSION} unlighthouse --version
+  retry: 2
+  only:
+    - main
 
 uploadReadme:
   stage: release
@@ -42,3 +45,6 @@ uploadReadme:
       -e SHORT_DESCRIPTION="Unlighthouse Docker image based official node LTS image"
       -e README_FILEPATH='/workspace/README.md'
         peterevans/dockerhub-description:latest
+  retry: 2
+  only:
+    - main
