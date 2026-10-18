@@ -1,22 +1,23 @@
 #### https://hub.docker.com/_/node
 FROM node:lts-alpine
 
-ARG BUILD_DATE
+ARG IMAGE_TAG="local"
+ARG BUILD_DATE="development"
 LABEL org.label-schema.name="Unlighthouse" \
-      org.label-schema.description="Unlighthouse Docker image based official node LTS image" \
-      org.label-schema.vendor="epicsoft LLC / Alexander Schwarz <as@epicsoft.one>" \
+      org.label-schema.description="Unlighthouse and Wrangler on Alpine, based on the official node LTS image" \
+      org.label-schema.vendor="epicsoft LLC / Alexander Schwarz <info@epicsoft.one>" \
       org.label-schema.url="https://gitlab.com/epicsoft-networks/unlighthouse/" \
-      org.label-schema.vcs-url="https://gitlab.com/epicsoft-networks/unlighthouse/tree/main/" \
-      org.label-schema.version="1.0" \
+      org.label-schema.vcs-url="https://gitlab.com/epicsoft-networks/unlighthouse/-/tree/main/" \
+      org.label-schema.version=${IMAGE_TAG} \
       org.label-schema.schema-version="1.0" \
       org.label-schema.build-date=${BUILD_DATE}
 
 LABEL image.name="epicsoft_unlighthouse" \
-      image.description="Unlighthouse Docker image based official node LTS image" \
+      image.description="Unlighthouse and Wrangler on Alpine, based on the official node LTS image" \
       maintainer="epicsoft LLC" \
-      maintainer.name="Alexander Schwarz <as@epicsoft.one>" \
+      maintainer.name="Alexander Schwarz <info@epicsoft.one>" \
       maintainer.url="https://epicsoft.one/" \
-      maintainer.copyright="Copyright 2024 epicsoft LLC / Alexander Schwarz" \
+      maintainer.copyright="Copyright 2024-2026 epicsoft LLC / Alexander Schwarz" \
       license="MIT"
 
 USER root

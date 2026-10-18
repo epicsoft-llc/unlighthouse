@@ -1,9 +1,8 @@
-version: "3.8"
 services:
 
   unlighthouse:
     image: epicsoft/unlighthouse:latest
     container_name: unlighthouse
-    command: "unlighthouse --site='https://example.com' --dekstop"
+    command: "unlighthouse --site='https://example.com' --desktop"
     ports:
       - 5678:5678
