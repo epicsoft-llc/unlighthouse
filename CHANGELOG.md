@@ -14,6 +14,20 @@ the versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html
 `latest` and creates the GitHub release from the entry below. Each release entry names the contained versions:
 Unlighthouse, Wrangler, Node.js, Chromium and Alpine. The weekly `latest` builds are not listed here.
 
+## [1.0.1] - 2026-10-18
+
+### Contents
+
+- Unlighthouse `0.19.1`, Wrangler `4.151.1`
+- Node.js `24.22.0`, Chromium `155.0.8059.39`, Alpine `3.24.2`
+
+### Security
+
+- The packages of the base image are upgraded as well (`apk upgrade`). `apk add` only installs what is missing, so
+  1.0.0 kept OpenSSL `3.5.8` from `node:lts-alpine`, although Alpine `3.24` already offered `3.5.9`, a security
+  release whose most severe fix is rated High. The upgrade also brings the zlib fix for CVE-2026-85091 and the
+  security updates of the X11 libraries Chromium uses
+
 ## [1.0.0] - 2026-10-18
 
 ### Contents

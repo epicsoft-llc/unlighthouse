@@ -82,5 +82,7 @@ docker run --rm unlighthouse:local wrangler --version
 - Commit messages use `feat:` / `fix:` / `ci:` / `chore:` prefixes.
 - Dockerfile style: one `RUN` per concern, packages one per line with `\`
   continuations, upstream reference URLs as `####` comments above the block.
+- `apk --no-cache upgrade` comes before `apk add`: `apk add` never upgrades the packages
+  of the base image, so their security fixes would only arrive with the next base image.
 - `CHANGELOG.md`: an entry goes under the version of its release tag; as long as the
   tag does not exist, the heading is only the date (`## YYYY-MM-DD`), never `[Unreleased]`.

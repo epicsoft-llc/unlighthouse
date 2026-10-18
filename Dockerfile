@@ -22,7 +22,9 @@ LABEL image.name="epicsoft_unlighthouse" \
 
 USER root
 
-RUN apk --no-cache add ca-certificates \
+#### packages of the base image lag behind the Alpine repository - the upgrade brings their security fixes
+RUN apk --no-cache upgrade \
+ && apk --no-cache add ca-certificates \
                        chromium \
  && update-ca-certificates \
  && rm -rf /var/cache/apk/*
