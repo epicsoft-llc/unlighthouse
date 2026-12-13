@@ -29,12 +29,12 @@ contained versions are listed in the [changelog](https://gitlab.com/epicsoft-net
 
 | Tag | Content |
 |---|---|
-| `1.0.2` | exactly this build - **use this in production** |
+| `1.0.3` | exactly this build - **use this in production** |
 | `1.0`, `1` | newest release of that line |
 | `latest` | rebuilt weekly with the newest Node.js LTS, Unlighthouse and Wrangler, also moved by every release |
 
-`1.0.2` contains Unlighthouse `0.19.1`, Wrangler `4.157.0`, Node.js `26.13.0`, Chromium `156.0.8078.79` and Alpine
-`3.24.3`.
+`1.0.3` contains Unlighthouse `0.20.0`, Wrangler `4.173.1`, Node.js `26.15.0`, Chromium `158.0.8127.107` and Alpine
+`3.25.0`.
 
 ## Examples
 

@@ -14,6 +14,22 @@ the versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html
 `latest` and creates the GitHub release from the entry below. Each release entry names the contained versions:
 Unlighthouse, Wrangler, Node.js, Chromium and Alpine. The weekly `latest` builds are not listed here.
 
+## [1.0.3] - 2026-12-13
+
+### Contents
+
+- Unlighthouse `0.20.0`, Wrangler `4.173.1`
+- Node.js `26.15.0`, Chromium `158.0.8127.107`, Alpine `3.25.0`
+
+### Changed
+
+- Unlighthouse `0.20.0` (was `0.19.1`), Wrangler `4.173.1` (was `4.157.0`)
+
+### Security
+
+- Chromium `158.0.8127.107` with the security fixes of Chrome 157 and 158
+- Node.js `26.15.0`, a security release, OpenSSL `3.5.10`, expat `2.11.0`, zlib `1.4` and Alpine `3.25.0` (was `3.24.3`)
+
 ## [1.0.2] - 2026-11-03
 
 ### Contents
