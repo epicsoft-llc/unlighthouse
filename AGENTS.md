@@ -37,6 +37,7 @@ Versioning follows Semantic Versioning, the rules are at the top of `CHANGELOG.m
 | `release` | tag `X.Y.Z` | fails unless `CHANGELOG.md` has `## [X.Y.Z] - <date>`; same build, pushes `X.Y.Z`, `X.Y`, `X` and `latest` to both registries |
 | `uploadReadme` | branch `main` | README as Docker Hub description, at most 25,000 characters |
 | `github-release` | tag `X.Y.Z`, after `release` | waits for the tag on GitHub, creates the release from the `CHANGELOG.md` entry |
+| `DEP:image`, `SEC:image` | default branch | warn about updates and known vulnerabilities in the published images, see [image-check](https://gitlab.com/epicsoft-networks/ci/-/blob/main/image-check/README.md) |
 
 The test (`unlighthouse --version`, `wrangler --version`) runs **before** the push — a
 broken image never reaches a registry. A multi-platform build cannot be loaded locally,
